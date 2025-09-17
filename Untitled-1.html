@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            
+        }
+        body {
+            background-color: #0fa7df;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            height: auto;
+            padding: 30px;
+    
+            border-radius: 8px;
+            
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        p {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        input {
+            width: 100%;
+            gap: 10px;
+            border-color:solid black ;
+            padding: 10px;
+            border: 1px solid #070707;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .radio{
+            width: 5%;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            margin: 30px 5px 5px 1px;
+            padding: 10px 5px 5px 5px;
+            font-size: 16px;
+            border-radius: 3px;
+        
+            width: 100%;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>College Admission Information</h1>
+        
+        
+            <div>
+                <p>Full Name</p>
+                <input type="text" name="uname"id="uname"  placeholder="Name">
+            </div>
+            
+            <div>
+                <p>Date of Birth</p>
+                <input type="date" id="udate" name="date" >
+            </div>
+            
+            <div>
+                <p>Gender</p>
+                <div style="display: flex;" class="radio">
+                    <input type="radio" name="Gender"id="umale"><p>Male</p>
+                    <input type="radio" name="Gender"><p>Female</p>
+                    
+                </div>
+            </div>
+            
+            <div>
+                <p>Email Address</p>
+                <input type="email" name="uemail" id="uname"placeholder="Email" required>
+            </div>
+            
+            <div>
+                <p>Phone Number</p>
+                <input type="tel"  name="phone" id="uphone"placeholder="Phone Number">
+            </div>
+            
+            <div >
+                <p>Address</p>
+                <input type="address" name="address" id="uaddress" placeholder="address" required>
+            </div>
+            
+            <div>
+                <p>Parent Name</p>
+                <input type="text" name="Parent Name" id="upname" placeholder="Parent Name">
+            </div>
+            
+            <div>
+                <p>Degree</p>
+                <input type="text" name="Degree" id="udegree" placeholder="Degree" >
+            </div>
+            <div><button type="submit" onclick="ans()">Submit Information</button></div>
+            </div>
+            
+</body>
+<script>
+     function ans() {
+            let username = document.getElementById('uname').value;
+            let userdate = document.getElementById('udate').value;
+            let usergender = document.getElementById('umale').value;
+            let useremail = document.getElementById('uemail').value;
+            let useraddress = document.getElementById('uaddress').value;
+            let userpname = document.getElementById('upname').value;
+            let userdegree = document.getElementById('udegree').value;
+
+            console.log(username);
+        }
+
+</script>
+</html>

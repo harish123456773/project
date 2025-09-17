@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Plan</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <header>
+        <h1>Healthy Diet Plan</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#meals">Meals</a></li>
+                <li><a href="#bmi">BMI Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home">
+    <img src="D:\project\Pins\meal-planning-notepad-food-assortment.jpg" width="600">
+                <h2>Welcome to Your Healthy Diet Plan</h2>
+        <p>Discover personalized meal plans to stay fit and healthy.</p>
+    </section>
+    
+    <section id="meals">
+        <h2>Meal Plans</h2>
+        <ul>
+            <li>Breakfast: Oatmeal, Fruits, and Nuts</li>
+            <li>Lunch: Grilled Chicken Salad</li>
+            <li>Dinner: Steamed Vegetables and Brown Rice</li>
+        </ul>
+    </section>
+    
+    <section id="bmi">
+        <h2>BMI Calculator</h2>
+        <label for="weight">Weight (kg):</label>
+        <input type="number" id="weight" placeholder="Enter weight">
+        <label for="height">Height (m):</label>
+        <input type="number" id="height" placeholder="Enter height">
+        <button onclick="calculateBMI()">Calculate</button>
+        <p id="bmi-result"></p>
+    </section>
+    
+    <script src="script2.js"></script>
+</body>
+</html>

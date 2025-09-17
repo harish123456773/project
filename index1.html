@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Tracker</title>
+  <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Fitness Tracker</h1>
+
+    <!-- Form to add activities -->
+    <form id="fitnessForm">
+      <label for="activity">Activity:</label>
+      <input type="text" id="activity" name="activity" required placeholder="e.g., Running">
+
+      <label for="duration">Duration (minutes):</label>
+      <input type="number" id="duration" name="duration" required placeholder="e.g., 30">
+
+      <label for="calories">Calories Burned:</label>
+      <input type="number" id="calories" name="calories" required placeholder="e.g., 200">
+
+      <button type="submit">Add Activity</button>
+    </form>
+
+    <!-- Display activity log -->
+    <h2>Activity Log</h2>
+    <ul id="activityLog"></ul>
+
+    <!-- Clear all activities -->
+    <button id="clearActivities">Clear All Activities</button>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>

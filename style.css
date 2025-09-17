@@ -1,0 +1,94 @@
+body{
+    font-family: Arial,sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+  }
+  
+  header{
+    background: #7f0404;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+  }
+  
+  header h1{
+    margin: 0;
+  }
+  h2{
+    color: #5b567a;
+  }
+  nav ul{
+    list-style: none;
+    padding: 0;
+  }
+  
+  nav ul li{
+    display: inline;
+    margin: 0 10px;
+  }
+  
+  nav ul li a{
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  section{
+    padding: 2rem;
+    margin: 1rem 0;
+    background: #fff;
+  }
+  
+  .workout-plan{
+    margin-bottom: 2rem;
+  }
+  
+  footer{
+    text-align: center;
+    padding: 1rem 0;
+    background: #6e0505;
+    color: #fff;
+  }
+  
+  form{
+    display: flex;
+    flex-direction: column;
+  }
+button{
+  height: 50px;
+  width: 130px;
+  border-radius: 60px;
+  background-color: #d22b3e;
+  font-size: 20px;
+}
+button:active{
+  background-color: #5497d6;
+}
+ 
+  
+  form label{
+    margin-top: 10px;
+  }
+  
+  form input, form textarea{
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form button{
+    margin-top: 15px;
+    padding: 10px;
+    background: #d22b3e;
+    color: #e8e1e1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  form button:hover{
+    background: #5497d6;
+  }
+  
